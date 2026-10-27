@@ -38,24 +38,9 @@ const projectsContentRequests = [
   "projects.archived.russia.description",
 ].map((contentKey) => ({ sectionName: "content", contentKey }));
 
-const archivedProjects = [
-  {
-    id: "japan",
-    href: "/24122200597_SONG%20Guohua.pdf",
-  },
-  {
-    id: "humanitarian",
-    href: "/BAPA3001_Final_Guohua.S.pdf",
-  },
-  {
-    id: "fdi",
-    href: "/STST2001%20AE4_Guohua.S.pdf",
-  },
-  {
-    id: "russia",
-    href: "/Thesis_Fall2025_Guohua%20Song.pdf",
-  },
-] as const;
+const archivedProjects = ["japan", "humanitarian", "fdi", "russia"].map(
+  (id) => ({ id }),
+);
 
 export function Projects() {
   const content = useContent(projectsContentRequests);
@@ -130,12 +115,9 @@ export function Projects() {
 
           <div className="grid gap-3 md:grid-cols-2">
             {archivedProjects.map((project) => (
-              <a
+              <article
                 className="group/paper flex h-full flex-col rounded-xl border border-blue-200/18 bg-[linear-gradient(145deg,rgb(7_26_49/0.74),rgb(6_19_37/0.72))] p-4 transition hover:border-blue-200/45 hover:bg-blue-400/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-200 md:p-5"
-                href={project.href}
                 key={project.id}
-                rel="noreferrer"
-                target="_blank"
               >
                 <div className="flex items-start justify-between gap-3">
                   <FaFilePdf
@@ -154,9 +136,8 @@ export function Projects() {
                 </p>
                 <span className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-sky-300 group-hover/paper:text-sky-200">
                   {content["projects.archived.open"]}
-                  <FaExternalLinkAlt className="size-3" aria-hidden />
                 </span>
-              </a>
+              </article>
             ))}
           </div>
         </section>

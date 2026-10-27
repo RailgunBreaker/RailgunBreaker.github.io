@@ -70,9 +70,9 @@
     "ja": "コクカ"
   },
   "overview.summary": {
-    "en": "Undergraduate portfolio spanning global liberal arts, Asia-Pacific affairs, languages, and amateur radio.",
-    "zh": "本科生作品集，关注全球教养、亚太事务、语言与业余无线电。",
-    "ja": "グローバル教養、アジア太平洋地域研究、言語、アマチュア無線に取り組む学部生のポートフォリオ。"
+    "en": "Political science at Waseda. Trade networks, code, and a camera.",
+    "zh": "在早稻田学习政治学。关注贸易网络，也写代码、拍照片。",
+    "ja": "早稲田で政治学を学んでいます。貿易ネットワーク、コード、そしてカメラ。"
   },
   "overview.language.label": {
     "en": "Language",
@@ -185,24 +185,24 @@
     "ja": "自己紹介"
   },
   "introduction.academic": {
-    "en": "I will begin an MA in Political Science at Waseda University's Graduate School of Political Science in 2026, supervised by Prof. Shuhei Kurizaki. This builds on my dual bachelor's degrees in Asia Pacific Affairs at the Australian National University and Global Liberal Arts at Ritsumeikan University.",
-    "zh": "我将于2026年进入早稻田大学政治学研究科攻读政治学硕士，由栗崎周平教授指导。此前，我分别在澳大利亚国立大学攻读亚太事务学士、在立命馆大学攻读全球教养学士。",
-    "ja": "2026年より早稲田大学大学院政治学研究科の修士課程に進学し、栗崎周平教授の指導を受ける予定である。オーストラリア国立大学のアジア太平洋地域研究と立命館大学のグローバル教養による二つの学士課程での学びを基盤としている。"
+    "en": "I’m an MA student in Political Science at Waseda University, supervised by Prof. Shuhei Kurizaki. I came here via Asia Pacific Affairs at ANU and Global Liberal Arts at Ritsumeikan.",
+    "zh": "我目前在早稻田大学攻读政治学硕士，师从栗崎周平教授。此前，我在澳大利亚国立大学与立命馆大学分别学习亚太事务与全球教养。",
+    "ja": "早稲田大学で栗崎周平教授の指導のもと、政治学の修士課程に在籍しています。それ以前は、オーストラリア国立大学でアジア太平洋地域研究を、立命館大学でグローバル教養を学びました。"
   },
   "introduction.research": {
-    "en": "My research interests lie in international political economy, particularly in how political expectations and geopolitical risk are reshaping global trade and production networks. I am interested in the limitations of efficiency-based frameworks such as world-systems theory in explaining recent changes in supply chains, trade governance, and outsourcing decisions. Drawing on cases such as rising strategic tensions involving China, the Russia-Ukraine war, and the weakening of the WTO, I seek to explore how expectations about future conflict, coercion, and institutional reliability influence state and firm behavior, as well as the growing role of high-standard trade arrangements such as the CPTPP.",
-    "zh": "我的研究兴趣集中在国际政治经济学，尤其关注政治预期与地缘政治风险如何重塑全球贸易和生产网络。我希望探讨以效率为核心的理论框架，例如世界体系理论，在解释近年来供应链、贸易治理和外包决策变化时的局限。通过观察与中国相关的战略紧张局势、俄乌战争以及 WTO 影响力减弱等案例，我关注对未来冲突、胁迫和制度可靠性的预期如何影响国家与企业行为，以及 CPTPP 等高标准贸易安排日益增长的作用。",
-    "ja": "私の研究関心は国際政治経済学にあり、特に政治的期待や地政学的リスクがグローバルな貿易・生産ネットワークをどのように再編しているのかに注目している。サプライチェーン、貿易ガバナンス、アウトソーシングの意思決定における近年の変化を説明するうえで、世界システム論のような効率性を重視する枠組みにはどのような限界があるのかを考えている。中国をめぐる戦略的緊張、ロシア・ウクライナ戦争、WTO の弱体化などを手がかりに、将来の紛争、強制、制度的信頼性への期待が国家や企業の行動にどう影響するのか、また CPTPP のような高水準の貿易協定がどのような役割を増しているのかを探究している。"
+    "en": "When trade becomes a political instrument, where do the effects travel? I’m interested in international political economy and economic statecraft—especially the weaponization of economic interdependence.",
+    "zh": "当贸易成为政治工具，影响会传向何处？我关注国际政治经济学与经济治国术，尤其是经济相互依赖的武器化。",
+    "ja": "貿易が政治の手段になるとき、その影響はどこへ及ぶのか。国際政治経済と経済的国策、とりわけ経済的相互依存の武器化に関心があります。"
   },
   "introduction.personal": {
-    "en": "Outside of my academic work, I am passionate about music games, photography, amateur radio, and Japanese culture. I enjoy exploring both the serious and playful sides of life — whether it's investigating education policy or perfecting a song in 太鼓の達人.",
-    "zh": "在学术之外，我热爱音乐游戏、摄影、业余无线电和日本文化。我喜欢探索生活中严肃与玩乐并存的一面，无论是研究教育政策，还是在《太鼓の達人》中反复练习一首曲子。",
-    "ja": "学業の外では、音楽ゲーム、写真、アマチュア無線、日本文化に強い関心がある。教育政策を調べるような真面目な時間も、『太鼓の達人』で一曲を仕上げていくような遊び心のある時間も、どちらも大切にしている。"
+    "en": "Away from trade data: photography, amateur radio, and one more attempt at 太鼓の達人.",
+    "zh": "离开贸易数据之后：摄影、业余无线电，还有再来一局太鼓达人。",
+    "ja": "貿易データを離れたら、写真、アマチュア無線、そして太鼓の達人をもう一曲。"
   },
   "projects.title": {
-    "en": "Selected Project",
-    "zh": "精选项目",
-    "ja": "主要プロジェクト"
+    "en": "On my workbench",
+    "zh": "正在做的事",
+    "ja": "いま作っているもの"
   },
   "projects.sscim.eyebrow": {
     "en": "Current project · Open source",
@@ -250,9 +250,9 @@
     "ja": "移民、人道的保護、経済安全保障、強制外交を扱った研究論文。"
   },
   "projects.archived.open": {
-    "en": "Read paper",
-    "zh": "阅读论文",
-    "ja": "論文を読む"
+    "en": "Paper currently offline",
+    "zh": "论文暂未公开",
+    "ja": "本文は現在非公開"
   },
   "projects.archived.japan.title": {
     "en": "Recent Foreign-Labor Reforms and the Limits of Social Incorporation in Japan, 2019–2026",
@@ -475,9 +475,9 @@
     "ja": "学歴"
   },
   "education.waseda.date": {
-    "en": "2026 – 2028",
-    "zh": "2026年 – 2028年",
-    "ja": "2026年 – 2028年"
+    "en": "2026 – present",
+    "zh": "2026年 – 至今",
+    "ja": "2026年 – 現在"
   },
   "education.waseda.meta": {
     "en": "Waseda University, Tokyo, Japan",
@@ -495,9 +495,9 @@
     "ja": "指導教員：栗崎周平教授"
   },
   "education.waseda.bullet2": {
-    "en": "Thesis: From Efficiency to Resilience — the political economy of trade reorganization amid great-power competition in semiconductor supply chains.",
-    "zh": "论文：从效率到韧性——大国竞争时代半导体供应链贸易重组的政治经济学。",
-    "ja": "修士論文：効率性からレジリエンスへ—半導体サプライチェーンをめぐる大国間競争下の貿易再編の政治経済学。"
+    "en": "Research interests: international political economy, economic statecraft, and trade networks. Thesis topic in development.",
+    "zh": "研究兴趣：国际政治经济学、经济治国术与贸易网络。硕士论文选题仍在探索中。",
+    "ja": "研究関心：国際政治経済、経済的国策、貿易ネットワーク。修士論文のテーマは検討中。"
   },
   "education.anu.date": {
     "en": "2023 – 2026",
@@ -820,9 +820,9 @@
     "ja": "ACMAアマチュア無線Foundation認定証"
   },
   "hobbies.title": {
-    "en": "Hobbies",
-    "zh": "兴趣爱好",
-    "ja": "趣味"
+    "en": "Beyond the research",
+    "zh": "研究之外",
+    "ja": "研究の外で"
   },
   "hobbies.mun.title": {
     "en": "Model United Nations",
@@ -1033,5 +1033,20 @@
     "en": "Muse Dash (Intermediate)",
     "zh": "Muse Dash（Intermediate）",
     "ja": "Muse Dash（Intermediate）"
+  },
+  "background.title": {
+    "en": "The path here",
+    "zh": "一路走来",
+    "ja": "これまでの歩み"
+  },
+  "background.detail": {
+    "en": "Education, experience & toolkit",
+    "zh": "教育、经历与技能",
+    "ja": "学歴・経験・スキル"
+  },
+  "background.cv": {
+    "en": "View CV",
+    "zh": "查看简历",
+    "ja": "CVを見る"
   }
 }

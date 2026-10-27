@@ -7,6 +7,9 @@ import { LanguageSelector } from "../ui/LanguageSelector";
 import { RollingImages } from "../ui/RollingImages";
 
 const overviewContentRequests = [
+  ...["overview.summary", "introduction.academic", "introduction.personal"].map(
+    (contentKey) => ({ sectionName: "content", contentKey }),
+  ),
   { sectionName: "content", contentKey: "overview.name" },
   { sectionName: "content", contentKey: "overview.legalName.first.text" },
   { sectionName: "content", contentKey: "overview.legalName.first.annotation" },
@@ -179,12 +182,23 @@ export function Overview() {
             <p className="mt-2 text-xl font-semibold text-slate-300 drop-shadow-[0_3px_2px_rgb(0_0_0/0.35)] md:text-2xl">
               (<LegalName content={content} />)
             </p>
+            <p className="mt-4 max-w-xl text-base leading-7 text-sky-100">
+              {content["overview.summary"]}
+            </p>
             <div className="mt-6 flex justify-center sm:hidden">
               <LanguageSelector />
             </div>
           </div>
         </div>
 
+        <div className="px-5 pb-6 md:px-8">
+          <p className="max-w-4xl leading-7 text-slate-300">
+            {content["introduction.academic"]}
+          </p>
+          <p className="mt-3 leading-7 text-slate-400">
+            {content["introduction.personal"]}
+          </p>
+        </div>
         <div className="grid grid-cols-1 gap-2 px-3 pb-3 sm:grid-cols-2 md:px-4 md:pb-4 lg:grid-cols-3">
           {factGroups.map((group) => (
             <section
