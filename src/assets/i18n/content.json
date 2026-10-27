@@ -154,16 +154,6 @@
     "zh": "电子邮件（学术）",
     "ja": "メール（大学）"
   },
-  "overview.emailAcademic.ritsumeikan": {
-    "en": "gl0042hs@ed.ritsumei.ac.jp",
-    "zh": "gl0042hs@ed.ritsumei.ac.jp",
-    "ja": "gl0042hs@ed.ritsumei.ac.jp"
-  },
-  "overview.emailAcademic.anu": {
-    "en": "u7712843@anu.edu.au",
-    "zh": "u7712843@anu.edu.au",
-    "ja": "u7712843@anu.edu.au"
-  },
   "overview.callsign.label": {
     "en": "Callsign",
     "zh": "呼号",
@@ -185,9 +175,9 @@
     "ja": "自己紹介"
   },
   "introduction.academic": {
-    "en": "I’m an MA student in Political Science at Waseda University, supervised by Prof. Shuhei Kurizaki. I came here via Asia Pacific Affairs at ANU and Global Liberal Arts at Ritsumeikan.",
-    "zh": "我目前在早稻田大学攻读政治学硕士，师从栗崎周平教授。此前，我在澳大利亚国立大学与立命馆大学分别学习亚太事务与全球教养。",
-    "ja": "早稲田大学で栗崎周平教授の指導のもと、政治学の修士課程に在籍しています。それ以前は、オーストラリア国立大学でアジア太平洋地域研究を、立命館大学でグローバル教養を学びました。"
+    "en": "I’m Guohua Song, also known as RailgunBreaker, an MA student in Political Science at Waseda University supervised by Prof. Shuhei Kurizaki. I came here via Asia Pacific Affairs at ANU and Global Liberal Arts at Ritsumeikan.",
+    "zh": "我是宋国华，也叫 RailgunBreaker，目前在早稻田大学攻读政治学硕士，师从栗崎周平教授。此前，我在澳大利亚国立大学与立命馆大学分别学习亚太事务与全球教养。",
+    "ja": "宋国華、ハンドルネームは RailgunBreaker です。早稲田大学で栗崎周平教授の指導のもと、政治学の修士課程に在籍しています。それ以前は、オーストラリア国立大学でアジア太平洋地域研究を、立命館大学でグローバル教養を学びました。"
   },
   "introduction.research": {
     "en": "When trade becomes a political instrument, where do the effects travel? I’m interested in international political economy and economic statecraft—especially the weaponization of economic interdependence.",
@@ -195,9 +185,9 @@
     "ja": "貿易が政治の手段になるとき、その影響はどこへ及ぶのか。国際政治経済と経済的国策、とりわけ経済的相互依存の武器化に関心があります。"
   },
   "introduction.personal": {
-    "en": "Away from trade data: photography, amateur radio, and one more attempt at 太鼓の達人.",
-    "zh": "离开贸易数据之后：摄影、业余无线电，还有再来一局太鼓达人。",
-    "ja": "貿易データを離れたら、写真、アマチュア無線、そして太鼓の達人をもう一曲。"
+    "en": "Outside research, I enjoy photography, amateur radio, Microsoft Flight Simulator, and rhythm games like 太鼓の達人.",
+    "zh": "研究之外，我喜欢摄影、业余无线电、微软模拟飞行，以及太鼓达人等音乐游戏。",
+    "ja": "研究の合間には、写真、アマチュア無線、Microsoft Flight Simulator、太鼓の達人などの音楽ゲームを楽しんでいます。"
   },
   "projects.title": {
     "en": "On my workbench",
@@ -1048,5 +1038,20 @@
     "en": "View CV",
     "zh": "查看简历",
     "ja": "CVを見る"
+  },
+  "overview.emailAcademic.address": {
+    "en": "ghsong@ruri.waseda.jp",
+    "zh": "ghsong@ruri.waseda.jp",
+    "ja": "ghsong@ruri.waseda.jp"
+  },
+  "hobbies.flightSimulation.title": {
+    "en": "Flight Simulation",
+    "zh": "模拟飞行",
+    "ja": "フライトシミュレーション"
+  },
+  "hobbies.flightSimulation.microsoft": {
+    "en": "Microsoft Flight Simulator",
+    "zh": "微软模拟飞行（Microsoft Flight Simulator）",
+    "ja": "Microsoft Flight Simulator"
   }
 }

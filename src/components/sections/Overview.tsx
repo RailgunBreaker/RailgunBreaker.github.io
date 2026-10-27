@@ -7,9 +7,12 @@ import { LanguageSelector } from "../ui/LanguageSelector";
 import { RollingImages } from "../ui/RollingImages";
 
 const overviewContentRequests = [
-  ...["overview.summary", "introduction.academic", "introduction.personal"].map(
-    (contentKey) => ({ sectionName: "content", contentKey }),
-  ),
+  ...[
+    "overview.summary",
+    "introduction.academic",
+    "introduction.research",
+    "introduction.personal",
+  ].map((contentKey) => ({ sectionName: "content", contentKey })),
   { sectionName: "content", contentKey: "overview.name" },
   { sectionName: "content", contentKey: "overview.legalName.first.text" },
   { sectionName: "content", contentKey: "overview.legalName.first.annotation" },
@@ -21,8 +24,7 @@ const overviewContentRequests = [
   { sectionName: "content", contentKey: "overview.emailWeb.label" },
   { sectionName: "content", contentKey: "overview.emailWeb.address" },
   { sectionName: "content", contentKey: "overview.emailAcademic.label" },
-  { sectionName: "content", contentKey: "overview.emailAcademic.ritsumeikan" },
-  { sectionName: "content", contentKey: "overview.emailAcademic.anu" },
+  { sectionName: "content", contentKey: "overview.emailAcademic.address" },
   { sectionName: "content", contentKey: "overview.callsign.label" },
   { sectionName: "content", contentKey: "overview.callsign.bg" },
   { sectionName: "content", contentKey: "overview.callsign.vk" },
@@ -53,12 +55,8 @@ const factGroups: FactGroup[] = [
     labelKey: "overview.emailAcademic.label",
     items: [
       {
-        contentKey: "overview.emailAcademic.ritsumeikan",
-        href: "mailto:gl0042hs@ed.ritsumei.ac.jp",
-      },
-      {
-        contentKey: "overview.emailAcademic.anu",
-        href: "mailto:u7712843@anu.edu.au",
+        contentKey: "overview.emailAcademic.address",
+        href: "mailto:ghsong@ruri.waseda.jp",
       },
     ],
   },
@@ -195,7 +193,10 @@ export function Overview() {
           <p className="max-w-4xl leading-7 text-slate-300">
             {content["introduction.academic"]}
           </p>
-          <p className="mt-3 leading-7 text-slate-400">
+          <p className="mt-3 max-w-4xl leading-7 text-slate-300">
+            {content["introduction.research"]}
+          </p>
+          <p className="mt-3 max-w-4xl leading-7 text-slate-400">
             {content["introduction.personal"]}
           </p>
         </div>

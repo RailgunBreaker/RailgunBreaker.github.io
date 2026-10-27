@@ -12,6 +12,7 @@ import {
   FaMusic,
   FaPhotoVideo,
   FaPlay,
+  FaPlane,
   FaShieldAlt,
   FaUsers,
   FaWordpress,
@@ -44,6 +45,10 @@ type ProfileItem = {
 };
 
 const hobbyGroups: HobbyGroup[] = [
+  {
+    titleKey: "hobbies.flightSimulation.title",
+    chips: [{ labelKey: "hobbies.flightSimulation.microsoft", Icon: FaPlane }],
+  },
   {
     titleKey: "hobbies.mun.title",
     chips: [
