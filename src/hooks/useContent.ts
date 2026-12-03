@@ -1,7 +1,6 @@
 import { z } from "zod";
-import { useLanguage } from "./stores/useLanguage";
+import { useLanguage, type Language } from "./stores/useLanguage";
 
-const languageSchema = z.enum(["en", "zh", "ja"]);
 const localizedContentSchema = z.object({
   en: z.string().min(1),
   zh: z.string().min(1),
@@ -14,36 +13,51 @@ const contentSections = import.meta.glob("../assets/i18n/*.json", {
   import: "default",
 }) as Record<string, unknown>;
 
-export type Language = z.infer<typeof languageSchema>;
+/* Every i18n file is validated once and merged into one dictionary; keys must be unique across files. */
+const dictionary = new Map<string, z.infer<typeof localizedContentSchema>>();
 
-type ContentRequest = {
-  contentKey: string;
-  sectionName: string;
-};
-
-type ContentResult = Record<string, string>;
-
-export function useContent(requests: ContentRequest[]): ContentResult {
-  const language = languageSchema.parse(useLanguage((state) => state.language));
-  const validatedSections = new Map<string, z.infer<typeof contentSchema>>();
-  const result: ContentResult = {};
-
-  for (const request of requests) {
-    let content = validatedSections.get(request.sectionName);
-
-    if (!content) {
-      const section =
-        contentSections[`../assets/i18n/${request.sectionName}.json`];
-      content = contentSchema.parse(section);
-      validatedSections.set(request.sectionName, content);
+for (const [file, section] of Object.entries(contentSections)) {
+  for (const [key, value] of Object.entries(contentSchema.parse(section))) {
+    if (dictionary.has(key)) {
+      throw new Error(`Duplicate i18n key "${key}" in ${file}`);
     }
+    dictionary.set(key, value);
+  }
+}
 
-    const localizedContent = localizedContentSchema.parse(
-      content[request.contentKey],
-    );
+export type { Language };
+export type TranslationValues = Record<string, string | number>;
+export type Translate = (key: string, values?: TranslationValues) => string;
 
-    result[request.contentKey] = localizedContent[language];
+export function translate(
+  language: Language,
+  key: string,
+  values?: TranslationValues,
+): string {
+  const entry = dictionary.get(key);
+
+  if (!entry) {
+    console.warn(`Missing i18n key "${key}"`);
+    return key;
   }
 
-  return result;
+  let text = entry[language];
+
+  for (const [name, value] of Object.entries(values ?? {})) {
+    text = text.replaceAll(`{${name}}`, String(value));
+  }
+
+  return text;
+}
+
+/** BCP 47 locale for Intl formatting of the active language. */
+export function localeOf(language: Language) {
+  return language === "zh" ? "zh-CN" : language;
+}
+
+export function useContent() {
+  const language = useLanguage((state) => state.language);
+  const t: Translate = (key, values) => translate(language, key, values);
+
+  return { t, language, locale: localeOf(language) };
 }

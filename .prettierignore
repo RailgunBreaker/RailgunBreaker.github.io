@@ -3,3 +3,4 @@ build
 coverage
 pnpm-lock.yaml
 scripts/prepare-image-links.sh
+src/assets/data

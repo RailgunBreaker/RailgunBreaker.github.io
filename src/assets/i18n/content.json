@@ -179,10 +179,10 @@
     "zh": "我是宋国华，也叫 RailgunBreaker，目前在早稻田大学攻读政治学硕士，师从栗崎周平教授。此前，我在澳大利亚国立大学与立命馆大学分别学习亚太事务与全球教养。",
     "ja": "宋国華、ハンドルネームは RailgunBreaker である。早稲田大学で栗崎周平教授の指導のもと、政治学の修士課程に在籍している。それ以前は、オーストラリア国立大学でアジア太平洋地域研究を、立命館大学でグローバル教養を学んだ。"
   },
-  "introduction.research": {
-    "en": "When trade becomes a political instrument, where do the effects travel? I’m interested in international political economy and economic statecraft—especially the weaponization of economic interdependence.",
-    "zh": "当贸易成为政治工具，影响会传向何处？我关注国际政治经济学与经济治国术，尤其是经济相互依赖的武器化。",
-    "ja": "貿易が政治の手段になるとき、その影響はどこへ及ぶのか。国際政治経済と経済的国策、とりわけ経済的相互依存の武器化に関心がある。"
+  "introduction.researchFocus": {
+    "en": "My research looks at what trade restrictions, sanctions and economic interdependence do in practice: how unevenly their political and economic effects fall across trade flows, industrial supply chains and cross-border economic relationships. I focus on trade diversion and supply-chain vulnerabilities, and I study them with quantitative methods. SSCIM, below, grew out of the same question.",
+    "zh": "我的研究关注贸易限制、经济制裁与经济相互依存在现实中的作用：它们的政治与经济影响如何不均衡地落在贸易流动、产业供应链和跨境经济关系上。我尤其关注贸易转移与供应链脆弱性，并以定量方法加以研究。下文的 SSCIM 也正源于同样的问题意识。",
+    "ja": "研究テーマは、貿易制限、経済制裁、経済的相互依存が現実に何をもたらすかである。その政治的・経済的影響が、貿易フロー、産業サプライチェーン、国境を越えた経済関係にどれほど不均等に及ぶのかを問う。とくに貿易転換とサプライチェーンの脆弱性に注目し、計量的手法で分析している。下で紹介するSSCIMも、同じ問題意識から生まれた。"
   },
   "introduction.personal": {
     "en": "Outside research, I enjoy photography, amateur radio, Microsoft Flight Simulator, and rhythm games like 太鼓の達人.",
@@ -229,90 +229,15 @@
     "zh": "查看源代码",
     "ja": "ソースを見る"
   },
-  "projects.archived.title": {
-    "en": "Archived (Past Projects)",
-    "zh": "归档（过往项目）",
-    "ja": "アーカイブ（過去の研究）"
-  },
-  "projects.archived.description": {
-    "en": "Selected research papers on migration, humanitarian protection, economic security, and coercive diplomacy.",
-    "zh": "关于移民、国际人道保护、经济安全与强制外交的精选研究论文。",
-    "ja": "移民、人道的保護、経済安全保障、強制外交を扱った研究論文。"
-  },
-  "projects.archived.open": {
-    "en": "Paper currently offline",
-    "zh": "论文暂未公开",
-    "ja": "本文は現在非公開"
-  },
-  "projects.archived.japan.title": {
-    "en": "Recent Foreign-Labor Reforms and the Limits of Social Incorporation in Japan, 2019–2026",
-    "zh": "日本近期外国劳工改革与社会融入的局限，2019–2026",
-    "ja": "日本における近年の外国人労働政策改革と社会的包摂の限界、2019–2026"
-  },
-  "projects.archived.japan.meta": {
-    "en": "Research Seminar",
-    "zh": "研究研讨课",
-    "ja": "リサーチ・セミナー"
-  },
-  "projects.archived.japan.description": {
-    "en": "Evaluates Japan’s transition from the Technical Intern Training Program toward Specified Skilled Worker and Employment for Skill Development. It argues that reform improves worker recognition and support while preserving selective settlement, family restrictions, and administrative control.",
-    "zh": "评估日本从技能实习制度转向特定技能与育成就劳制度的过程。论文认为，改革改善了劳动者身份认定与支持，但仍保留选择性定居、家庭限制及行政管理。",
-    "ja": "技能実習制度から特定技能・育成就労制度への移行を検討する。労働者としての承認と支援は改善した一方、選択的な定住、家族制限、行政管理が残ると論じる。"
-  },
-  "projects.archived.humanitarian.title": {
-    "en": "Bilateral Politics and Uneven Humanitarian Protection: North Korean Escapee Corridors in East Asia",
-    "zh": "双边政治与不均衡的人道保护：东亚朝鲜逃离者通道",
-    "ja": "二国間政治と不均衡な人道的保護：東アジアにおける北朝鮮脱出ルート"
-  },
-  "projects.archived.humanitarian.meta": {
-    "en": "Humanitarianism",
-    "zh": "国际人道主义",
-    "ja": "人道主義"
-  },
-  "projects.archived.humanitarian.description": {
-    "en": "Examines how sovereignty, legal classification, border control, and bilateral relations determine protection along North Korean escape routes. The paper shows why vulnerability alone does not guarantee humanitarian recognition or safe passage.",
-    "zh": "考察主权、法律分类、边境管制与双边关系如何决定朝鲜逃离路线上的保护结果，并说明脆弱性本身为何无法保证获得人道认定或安全通行。",
-    "ja": "主権、法的分類、国境管理、二国間関係が北朝鮮脱出ルートの保護結果をどう左右するかを分析し、脆弱性だけでは人道的承認や安全な移動が保証されないことを示す。"
-  },
-  "projects.archived.fdi.title": {
-    "en": "Foreign Direct Investment, Economic Interdependence, and Security in Asia",
-    "zh": "外国直接投资、经济相互依赖与亚洲安全",
-    "ja": "海外直接投資、経済的相互依存、アジアの安全保障"
-  },
-  "projects.archived.fdi.meta": {
-    "en": "Security Studies",
-    "zh": "安全研究",
-    "ja": "安全保障研究"
-  },
-  "projects.archived.fdi.description": {
-    "en": "Uses ASEAN and Vietnam to explore how FDI reshapes the economy-security nexus. It connects realist, Marxist, and trade-expectations approaches to the strategic pressures created by dependence on Chinese and US capital.",
-    "zh": "以东盟和越南为案例，探讨外国直接投资如何重塑经济—安全关系，并结合现实主义、马克思主义与贸易预期理论分析对中美资本依赖所产生的战略压力。",
-    "ja": "ASEANとベトナムを事例に、FDIが経済と安全保障の関係をどう変えるかを考察する。現実主義、マルクス主義、貿易期待理論を用いて米中資本への依存が生む戦略的圧力を分析する。"
-  },
-  "projects.archived.russia.title": {
-    "en": "Western Sanctions, Russian Resilience, and the Failure of Deterrence in 2022",
-    "zh": "西方制裁、俄罗斯韧性与2022年威慑失败",
-    "ja": "西側制裁、ロシアのレジリエンス、そして2022年の抑止失敗"
-  },
-  "projects.archived.russia.meta": {
-    "en": "Undergraduate Thesis",
-    "zh": "本科毕业论文",
-    "ja": "学士論文"
-  },
-  "projects.archived.russia.description": {
-    "en": "Explains the failure of pre-invasion economic deterrence as a credibility-resilience mismatch: Western energy dependence weakened signaling while Russia’s post-2014 financial insulation and alternative infrastructure increased its expected capacity to absorb sanctions.",
-    "zh": "以“可信度—韧性错配”解释入侵前经济威慑的失败：西方对俄罗斯能源的依赖削弱了威胁信号，而俄罗斯自2014年后建立的金融缓冲与替代基础设施提高了其承受制裁的预期能力。",
-    "ja": "侵攻前の経済的抑止の失敗を「信頼性とレジリエンスの不一致」として説明する。西側のエネルギー依存が威嚇の信頼性を弱める一方、2014年以降の金融的防御と代替インフラがロシアの制裁耐性への期待を高めたと論じる。"
-  },
   "experience.title": {
     "en": "Experience",
     "zh": "经历",
     "ja": "経験"
   },
   "experience.research.date": {
-    "en": "May 2025 – Present",
-    "zh": "2025年5月 – 至今",
-    "ja": "2025年5月 – 現在"
+    "en": "May 2025 – Sep 2026",
+    "zh": "2025年5月 – 2026年9月",
+    "ja": "2025年5月 – 2026年9月"
   },
   "experience.research.meta": {
     "en": "Ritsumeikan University, Osaka, Japan",
@@ -325,14 +250,14 @@
     "ja": "学生リサーチアシスタント – Huseyin Rasit 准教授"
   },
   "experience.research.bullet1": {
-    "en": "Classify and analyze 120–130 political-bias observations per month from international newspaper coverage of protests and demonstrations for Journalists of the Empire.",
-    "zh": "为 Journalists of the Empire 项目，每月对国际报纸有关抗议与示威的120–130条政治偏见观察进行分类和分析。",
-    "ja": "Journalists of the Empire のため、抗議・デモに関する国際紙の報道から毎月120–130件の政治的バイアスを分類・分析。"
+    "en": "Developed standardized coding criteria and inter-coder validation procedures for the systematic analysis of 120–130 political-bias observations per month in international protest coverage.",
+    "zh": "制定标准化编码规则与编码者间校验流程，每月系统分析国际抗议报道中的120–130条政治偏见观察。",
+    "ja": "国際的な抗議報道に見られる政治的バイアスを毎月120–130件体系的に分析するため、標準化したコーディング基準とコーダー間の検証手順を整備した。"
   },
   "experience.research.bullet2": {
-    "en": "Develop and maintain a Node.js and Playwright scraper that turns articles from The New York Times, The Times, and The Guardian into analysis-ready datasets.",
-    "zh": "开发并维护 Node.js/Playwright 爬虫，将《纽约时报》《泰晤士报》和《卫报》的文章整理为可供分析的数据集。",
-    "ja": "Node.js／Playwrightによるスクレイパーを開発・保守し、The New York Times、The Times、The Guardianの記事を分析可能なデータセットに整形。"
+    "en": "Automated research data collection and preprocessing with Node.js and Playwright, turning reporting from three major international newspapers into structured datasets for quantitative analysis.",
+    "zh": "使用 Node.js 与 Playwright 将研究数据的收集与预处理自动化，把三家主要国际报纸的报道整理为可供定量分析的结构化数据集。",
+    "ja": "Node.jsとPlaywrightで研究データの収集と前処理を自動化し、主要国際紙3紙の報道を計量分析用の構造化データセットに変換した。"
   },
   "experience.research.bullet3": {
     "en": "Refine content-analysis rules, document edge cases, and cross-check coding with research peers to strengthen inter-coder reliability.",
@@ -355,14 +280,14 @@
     "ja": "インターンシップ"
   },
   "experience.ana.bullet1": {
-    "en": "Built a predictive maintenance proposal using ACARS-based aircraft health data and Boeing AHM, enabling earlier risk detection and reducing AOG-driven disruption risk.",
-    "zh": "基于 ACARS 飞机健康数据与 Boeing AHM 制定预测性维护提案，以提前识别风险并降低 AOG 所导致的运行中断风险。",
-    "ja": "ACARS ベースの航空機ヘルスデータと Boeing AHM を用いた予知保全提案を作成し、リスクの早期検知と AOG 起因の運航支障リスク低減を目指した。"
+    "en": "Analyzed aircraft operations and maintenance data in Python and Excel, and proposed a system upgrade projected to cut equipment fault rates from 28% to 12%.",
+    "zh": "使用 Python 与 Excel 分析飞机运行与维修数据，提出一项系统升级方案，预计可将设备故障率从28%降至12%。",
+    "ja": "PythonとExcelで航空機の運航・整備データを分析し、設備故障率を28%から12%へ下げる見込みのシステム改善案を提案した。"
   },
   "experience.ana.bullet2": {
-    "en": "Designed a maintenance-operations coordination workflow to share aircraft condition insights between Operations Management and Maintenance, and proposed pre-arrival aircraft swap (\"ship change\") decisions to protect on-time performance and safety.",
-    "zh": "设计运行管理与维修部门之间共享飞机状态洞察的维护—运行协同流程，并提出到港前飞机调换（“ship change”）决策方案，以保障准点率与安全。",
-    "ja": "運航管理部門と整備部門の間で機体状態の知見を共有する整備・運航連携ワークフローを設計し、定時性と安全性を守るため到着前の機材変更（ship change）判断を提案した。"
+    "en": "Identified operational communication bottlenecks, designed cross-functional workflow improvements, and presented data-driven recommendations to the airport management committee.",
+    "zh": "识别运行环节中的沟通瓶颈，设计跨部门流程改进方案，并向机场管理委员会提交基于数据的建议。",
+    "ja": "運用上のコミュニケーションのボトルネックを特定し、部門横断の業務フロー改善を設計して、データに基づく提言を空港の管理委員会で発表した。"
   },
   "experience.photographer.date": {
     "en": "2010 – Present",
@@ -465,9 +390,9 @@
     "ja": "学歴"
   },
   "education.waseda.date": {
-    "en": "2026 – present",
-    "zh": "2026年 – 至今",
-    "ja": "2026年 – 現在"
+    "en": "2026 – Sep 2028 (exp.)",
+    "zh": "2026年 – 2028年9月（预计）",
+    "ja": "2026年 – 2028年9月（修了予定）"
   },
   "education.waseda.meta": {
     "en": "Waseda University, Tokyo, Japan",
@@ -485,9 +410,9 @@
     "ja": "指導教員：栗崎周平教授"
   },
   "education.waseda.bullet2": {
-    "en": "Research interests: international political economy, economic statecraft, and trade networks. Thesis topic in development.",
-    "zh": "研究兴趣：国际政治经济学、经济治国术与贸易网络。硕士论文选题仍在探索中。",
-    "ja": "研究関心：国際政治経済、経済的国策、貿易ネットワーク。修士論文のテーマは検討中。"
+    "en": "Research interests: the political and economic implications of trade restrictions, sanctions and economic interdependence, including trade diversion and supply-chain vulnerabilities, studied with quantitative methods.",
+    "zh": "研究兴趣：贸易限制、经济制裁与经济相互依存的政治与经济影响，包括贸易转移与供应链脆弱性，并以定量方法加以研究。",
+    "ja": "研究関心：貿易制限、経済制裁、経済的相互依存がもたらす政治的・経済的影響。貿易転換やサプライチェーンの脆弱性を含め、計量的手法で分析している。"
   },
   "education.anu.date": {
     "en": "2023 – 2026",
@@ -505,9 +430,9 @@
     "ja": "Bachelor of Asia Pacific Affairs, College of Asia and the Pacific"
   },
   "education.anu.bullet1": {
-    "en": "Cumulative GPA: 5.57/7",
-    "zh": "累计 GPA：5.57/7",
-    "ja": "累計 GPA: 5.57/7"
+    "en": "Grade: Distinction average",
+    "zh": "成绩：Distinction 平均",
+    "ja": "成績：Distinction 平均"
   },
   "education.anu.bullet2": {
     "en": "Relevant coursework: International Security Studies, Japanese Politics and Foreign Policy, Asian Economics, Peace and Conflict Studies.",
@@ -535,9 +460,9 @@
     "ja": "Bachelor of Global Liberal Arts, College of Global Liberal Arts"
   },
   "education.ritsumeikan.bullet1": {
-    "en": "Cumulative GPA: 3.85/5",
-    "zh": "累计 GPA：3.85/5",
-    "ja": "累計 GPA: 3.85/5"
+    "en": "Cumulative GPA: 3.94/5",
+    "zh": "累计 GPA：3.94/5",
+    "ja": "累計 GPA: 3.94/5"
   },
   "education.ritsumeikan.bullet2": {
     "en": "Relevant coursework, Law of Conflicts, Sociology, Political Theory, GIS",
@@ -560,9 +485,9 @@
     "ja": "ゼミ：志村真弓教授、U. Aytun Ozturk 教授、山下絵里教授、Huseyin Rasit 教授"
   },
   "education.icpsr.date": {
-    "en": "2024.6 – 2024.7",
-    "zh": "2024年6月 – 2024年7月",
-    "ja": "2024年6月 – 2024年7月"
+    "en": "Summer 2024",
+    "zh": "2024年夏",
+    "ja": "2024年夏"
   },
   "education.icpsr.meta": {
     "en": "University of Michigan, Ann Arbor, MI, USA",
@@ -575,9 +500,9 @@
     "ja": "サマープログラム – Inter-university Consortium for Political and Social Research"
   },
   "education.icpsr.bullet1": {
-    "en": "Summer Program – Inter-university Consortium for Political and Social Research",
-    "zh": "暑期项目 – 政治与社会研究校际联盟",
-    "ja": "サマープログラム – Inter-university Consortium for Political and Social Research"
+    "en": "Intensive quantitative training in regression analysis, Bayesian modeling, machine learning, network analysis and statistical programming in R.",
+    "zh": "接受回归分析、贝叶斯建模、机器学习、网络分析及 R 语言统计编程的集中定量训练。",
+    "ja": "回帰分析、ベイズモデリング、機械学習、ネットワーク分析、Rによる統計プログラミングの集中的な計量トレーニングを受けた。"
   },
   "education.icpsr.bullet2": {
     "en": "Courses: Regression, Machine Learning, Bayesian Modeling, Network Analysis",
@@ -813,26 +738,6 @@
     "en": "Beyond the research",
     "zh": "研究之外",
     "ja": "研究の外で"
-  },
-  "hobbies.mun.title": {
-    "en": "Model United Nations",
-    "zh": "模拟联合国",
-    "ja": "模擬国連"
-  },
-  "hobbies.mun.delegate": {
-    "en": "12 times as delegate",
-    "zh": "12次代表经历",
-    "ja": "代表として12回参加"
-  },
-  "hobbies.mun.volunteer": {
-    "en": "Volunteer",
-    "zh": "志愿者",
-    "ja": "ボランティア"
-  },
-  "hobbies.mun.chair": {
-    "en": "Chair",
-    "zh": "主席",
-    "ja": "議長"
   },
   "hobbies.website.title": {
     "en": "Personal Website",

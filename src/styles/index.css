@@ -1,139 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap");
 @import "tailwindcss";
 @import "@heroui/styles";
-
-@layer base {
-  :root {
-    color-scheme: dark;
-
-    --background: oklch(0.16 0.045 250);
-    --foreground: oklch(0.9 0.045 239);
-
-    --card: linear-gradient(
-      145deg,
-      rgb(9 30 56 / 0.72) 0%,
-      rgb(6 24 44 / 0.7) 100%
-    );
-
-    --surface: oklch(0.205 0.052 249);
-    --surface-foreground: var(--foreground);
-    --surface-secondary: oklch(0.245 0.055 248);
-    --surface-secondary-foreground: var(--foreground);
-    --surface-tertiary: oklch(0.295 0.06 247);
-    --surface-tertiary-foreground: var(--foreground);
-
-    --overlay: oklch(0.205 0.052 249);
-    --overlay-foreground: var(--foreground);
-
-    --muted: oklch(0.245 0.055 248);
-    --muted-foreground: oklch(0.72 0.045 240);
-    --scrollbar: oklch(0.5 0.07 240);
-
-    --default: oklch(0.28 0.056 248);
-    --default-foreground: var(--foreground);
-
-    --primary: oklch(0.68 0.14 236);
-    --primary-foreground: white;
-    --secondary: oklch(0.245 0.055 248);
-    --secondary-foreground: var(--foreground);
-
-    --accent: oklch(0.68 0.14 236);
-    --accent-foreground: oklch(0.13 0.04 250);
-
-    --field-background: oklch(0.22 0.052 249);
-    --field-foreground: var(--foreground);
-    --field-placeholder: var(--muted-foreground);
-    --field-border: oklch(0.36 0.075 242);
-
-    --success: oklch(0.72 0.14 155);
-    --success-foreground: oklch(0.13 0.04 155);
-    --warning: oklch(0.82 0.13 77);
-    --warning-foreground: oklch(0.18 0.045 72);
-    --danger: oklch(0.66 0.2 25);
-    --danger-foreground: oklch(0.99 0.006 236);
-
-    --segment: oklch(0.3 0.06 248);
-    --segment-foreground: var(--foreground);
-
-    --border: oklch(0.34 0.07 242);
-    --separator: oklch(0.29 0.06 244);
-    --focus: var(--accent);
-    --link: oklch(0.78 0.1 232);
-    --gradient-primary: linear-gradient(
-      135deg,
-      var(--primary) 0%,
-      oklch(0.58 0.13 210) 100%
-    );
-    --shadow-sm: 0 2px 8px rgb(0 0 0 / 0.28);
-    --shadow-md: 0 12px 30px rgb(2 6 18 / 0.35);
-    --shadow-lg: 0 24px 50px rgb(0 0 0 / 0.45);
-    --backdrop: rgb(1 8 21 / 0.7);
-  }
-
-  body {
-    background-color: var(--background);
-    color: var(--foreground);
-  }
-}
-
-@layer components {
-  .site-page-gradient {
-    background:
-      radial-gradient(
-        circle at 12% 15%,
-        oklch(0.53 0.16 235 / 0.18) 0%,
-        transparent 40%
-      ),
-      radial-gradient(
-        circle at 80% 5%,
-        oklch(0.58 0.13 210 / 0.14) 0%,
-        transparent 45%
-      ),
-      radial-gradient(
-        circle at 70% 85%,
-        oklch(0.45 0.09 220 / 0.12) 0%,
-        transparent 38%
-      ),
-      linear-gradient(145deg, #031224 0%, #020d1d 45%, #010815 100%);
-  }
-
-  .site-main-gradient {
-    background: linear-gradient(
-      180deg,
-      rgb(8 23 45 / 0.98) 0%,
-      rgb(7 20 40 / 0.97) 55%,
-      rgb(4 15 30 / 0.97) 100%
-    );
-  }
-
-  .site-section-gradient {
-    background: var(--card);
-  }
-
-  .rolling-images-track {
-    animation: rolling-images-scroll 45s linear infinite;
-  }
-}
-
-@keyframes rolling-images-scroll {
-  from {
-    transform: translateX(0);
-  }
-
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .rolling-images {
-    overflow-x: auto;
-  }
-
-  .rolling-images-track {
-    animation: none;
-  }
-}
 
 @font-face {
   font-family: "LXGW WenKai TC CJK";
@@ -146,7 +13,157 @@
   unicode-range: U+3000-9FFF, U+F900-FAFF, U+FF00-FFEF, U+20000-2FA1F;
 }
 
-html {
-  /* non-ja/zh characters skips LXGW */
-  font-family: "LXGW WenKai TC CJK", "Noto Sans", sans-serif;
+@theme {
+  /* non-ja/zh characters skip LXGW through its unicode-range */
+  --font-sans: "LXGW WenKai TC CJK", "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "LXGW WenKai TC CJK", "Space Mono", ui-monospace, monospace;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-code: "Space Mono", ui-monospace, monospace;
+
+  --color-night-0: #010815;
+  --color-night-1: #020d1d;
+  --color-night-2: #031224;
+  --color-line: rgb(148 197 255 / 0.14);
+  --color-line-strong: rgb(148 197 255 / 0.3);
+  --color-ink: #dbe8f7;
+  --color-mist: #8fa3bf;
+  --color-dim: #5f7694;
+  --color-glow: #7dd3fc;
+  --color-azure: #60a5fa;
+  --color-gold: #fcd34d;
+  --color-mint: #6ee7b7;
+  --color-don: #f2643f;
+
+  --ease-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --animate-ping-dot: ping-dot 2.2s infinite;
+  --animate-marquee: marquee 55s linear infinite;
+  --animate-fade-up: fade-up 0.6s var(--ease-snap) both;
+  --animate-flip: flip 0.06s linear;
+  --animate-hub-pulse: hub-pulse 2.4s var(--ease-snap) infinite;
+  --animate-st-pulse: st-pulse 1.6s ease-in-out infinite;
+  --animate-pop: pop 0.7s var(--ease-snap) forwards;
+  --animate-scope-idle: scope-idle 2.4s ease-in-out infinite;
+  --animate-beacon: beacon 1.3s steps(1, end) infinite;
+  --animate-strobe: strobe 1.9s linear infinite;
+
+  @keyframes ping-dot {
+    0% {
+      box-shadow: 0 0 0 0 rgb(110 231 183 / 0.55);
+    }
+    80%,
+    100% {
+      box-shadow: 0 0 0 10px rgb(110 231 183 / 0);
+    }
+  }
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
+  @keyframes flip {
+    50% {
+      transform: scaleY(0.55);
+    }
+  }
+  @keyframes hub-pulse {
+    from {
+      opacity: 0.8;
+      transform: scale(1);
+    }
+    to {
+      opacity: 0;
+      transform: scale(2.6);
+    }
+  }
+  @keyframes st-pulse {
+    50% {
+      opacity: 0.25;
+      transform: scale(0.7);
+    }
+  }
+  @keyframes pop {
+    from {
+      opacity: 1;
+      transform: translate(-50%, 0) scale(0.8);
+    }
+    to {
+      opacity: 0;
+      transform: translate(-50%, -60px) scale(1.25);
+    }
+  }
+  @keyframes scope-idle {
+    50% {
+      transform: scaleY(2.2);
+    }
+  }
+  @keyframes beacon {
+    50% {
+      opacity: 0.15;
+    }
+  }
+  @keyframes strobe {
+    0%,
+    6% {
+      opacity: 1;
+    }
+    8%,
+    100% {
+      opacity: 0;
+    }
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+
+    /* HeroUI theme variables, dark only */
+    --background: var(--color-night-1);
+    --foreground: var(--color-ink);
+    --surface: oklch(0.205 0.052 249);
+    --surface-foreground: var(--foreground);
+    --overlay: oklch(0.205 0.052 249);
+    --overlay-foreground: var(--foreground);
+    --muted: oklch(0.245 0.055 248);
+    --muted-foreground: var(--color-mist);
+    --default: oklch(0.28 0.056 248);
+    --default-foreground: var(--foreground);
+    --accent: var(--color-glow);
+    --accent-foreground: var(--color-night-0);
+    --border: var(--color-line);
+    --separator: var(--color-line);
+    --focus: var(--color-glow);
+    --link: var(--color-glow);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-glow);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: rgb(125 211 252 / 0.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
 }

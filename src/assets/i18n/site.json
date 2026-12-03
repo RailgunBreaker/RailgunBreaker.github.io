@@ -1,0 +1,477 @@
+{
+  "hero.researchTag": {
+    "en": "Research",
+    "zh": "研究",
+    "ja": "研究"
+  },
+  "sscim.tsmc": {
+    "en": "Open the TSMC sample",
+    "zh": "打开台积电示例",
+    "ja": "TSMCのサンプルを開く"
+  },
+  "net.title": {
+    "en": "TSMC · documented network",
+    "zh": "台积电 · 有据可查的关联网络",
+    "ja": "TSMC · 文書で確認できる取引網"
+  },
+  "net.levels": {
+    "en": "Documented steps",
+    "zh": "有据可查的层级",
+    "ja": "文書で確認できる段階"
+  },
+  "net.lv1": {
+    "en": "Level 1",
+    "zh": "第 1 级",
+    "ja": "1次"
+  },
+  "net.lvPlus": {
+    "en": "+ Level {n}",
+    "zh": "+ 第 {n} 级",
+    "ja": "+ {n}次"
+  },
+  "net.lvSup": {
+    "en": "level {n} supplier",
+    "zh": "第 {n} 级供应商",
+    "ja": "{n}次サプライヤー"
+  },
+  "net.lvCus": {
+    "en": "level {n} customer",
+    "zh": "第 {n} 级客户",
+    "ja": "{n}次顧客"
+  },
+  "net.root": {
+    "en": "centred firm",
+    "zh": "中心企业",
+    "ja": "中心企業"
+  },
+  "net.rootLinks": {
+    "en": "{n} direct documented links",
+    "zh": "{n} 条直接的有据关联",
+    "ja": "直接の取引記録 {n} 件"
+  },
+  "net.aria": {
+    "en": "TSMC's documented suppliers and customers, three levels deep, from the SSCIM dataset",
+    "zh": "SSCIM 数据集中台积电有据可查的三级供应商与客户",
+    "ja": "SSCIMデータセットにあるTSMCの3次までの供給元と顧客"
+  },
+  "net.axisSup": {
+    "en": "← Suppliers",
+    "zh": "← 供应商",
+    "ja": "← 供給元"
+  },
+  "net.axisCus": {
+    "en": "Customers →",
+    "zh": "客户 →",
+    "ja": "顧客 →"
+  },
+  "net.award": {
+    "en": "TSMC supplier award",
+    "zh": "台积电供应商奖",
+    "ja": "TSMCサプライヤー賞"
+  },
+  "net.ev.buyer": {
+    "en": "Buyer named the supplier",
+    "zh": "采购方公开了供应商",
+    "ja": "買い手が供給元を公表"
+  },
+  "net.ev.supplier": {
+    "en": "Supplier named the buyer",
+    "zh": "供应商公开了客户",
+    "ja": "供給元が買い手を公表"
+  },
+  "net.ev.filed": {
+    "en": "Named in a filing",
+    "zh": "见于证券申报文件",
+    "ja": "有価証券報告書類に記載"
+  },
+  "net.g.equipment": {
+    "en": "Equipment & optics",
+    "zh": "设备与光学",
+    "ja": "装置・光学"
+  },
+  "net.g.wafers": {
+    "en": "Wafers & masks",
+    "zh": "晶圆与掩模",
+    "ja": "ウェハ・マスク"
+  },
+  "net.g.materials": {
+    "en": "Materials & metals",
+    "zh": "材料与金属",
+    "ja": "材料・金属"
+  },
+  "net.g.chips": {
+    "en": "Chips",
+    "zh": "芯片",
+    "ja": "半導体"
+  },
+  "net.g.packaging": {
+    "en": "Packaging, boards & components",
+    "zh": "封装、基板与元件",
+    "ja": "パッケージ・基板・部品"
+  },
+  "net.g.assembly": {
+    "en": "Modules, assembly & brand",
+    "zh": "模组、组装与品牌",
+    "ja": "モジュール・組立・ブランド"
+  },
+  "net.g.build": {
+    "en": "Fab build & services",
+    "zh": "厂房建设与服务",
+    "ja": "工場建設・サービス"
+  },
+  "net.frontier": {
+    "en": "More links past this level",
+    "zh": "此层级之外还有关联",
+    "ja": "この先にも取引あり"
+  },
+  "net.pinned": {
+    "en": "Pinned",
+    "zh": "已固定",
+    "ja": "固定中"
+  },
+  "net.line": {
+    "en": "Named in a company's own document",
+    "zh": "见于企业自身文件",
+    "ja": "企業自身の文書に記載"
+  },
+  "net.chain": {
+    "en": "Position in the chain",
+    "zh": "产业链位置",
+    "ja": "サプライチェーン上の位置"
+  },
+  "net.groupCount": {
+    "en": "{group} · {n} firms at this depth",
+    "zh": "{group} · 此层级共 {n} 家企业",
+    "ja": "{group} · この段階で {n} 社"
+  },
+  "net.release": {
+    "en": "Release {n} pinned",
+    "zh": "释放 {n} 个固定节点",
+    "ja": "固定を解除（{n}）"
+  },
+  "net.settling": {
+    "en": "settling {p}%",
+    "zh": "布局中 {p}%",
+    "ja": "配置中 {p}%"
+  },
+  "net.hint": {
+    "en": "drag a firm to pin it",
+    "zh": "拖动企业即可固定",
+    "ja": "企業をドラッグして固定"
+  },
+  "net.idle": {
+    "en": "{firms} firms · {links} documented links · SSCIM supplier-tier data, {date}",
+    "zh": "{firms} 家企业 · {links} 条有据关联 · SSCIM 供应层级数据，{date}",
+    "ja": "{firms} 社 · 取引記録 {links} 件 · SSCIMサプライヤー階層データ（{date}）"
+  },
+  "flight.cap": {
+    "en": "Microsoft Flight Simulator · ANA Boeing 787-9",
+    "zh": "微软模拟飞行 · 全日空波音 787-9",
+    "ja": "Microsoft Flight Simulator · ANA ボーイング787-9"
+  },
+  "nav.work": {
+    "en": "Work",
+    "zh": "作品",
+    "ja": "制作"
+  },
+  "nav.photos": {
+    "en": "Photos",
+    "zh": "摄影",
+    "ja": "写真"
+  },
+  "nav.journey": {
+    "en": "Journey",
+    "zh": "足迹",
+    "ja": "歩み"
+  },
+  "nav.off": {
+    "en": "Off-hours",
+    "zh": "业余",
+    "ja": "オフ"
+  },
+  "nav.contact": {
+    "en": "Say hi",
+    "zh": "打个招呼",
+    "ja": "連絡する"
+  },
+  "hero.now": {
+    "en": "Now · MA Political Science at Waseda · Tokyo",
+    "zh": "现在 · 早稻田大学政治学硕士 · 东京",
+    "ja": "現在 · 早稲田大学 政治学修士 · 東京"
+  },
+  "hero.photos": {
+    "en": "See the photos",
+    "zh": "看看照片",
+    "ja": "写真を見る"
+  },
+  "hero.sscim": {
+    "en": "SSCIM demo",
+    "zh": "SSCIM 演示",
+    "ja": "SSCIM デモ"
+  },
+  "hero.email": {
+    "en": "Email me",
+    "zh": "写邮件给我",
+    "ja": "メールを送る"
+  },
+  "stat.views": {
+    "en": "views on Pexels",
+    "zh": "Pexels 浏览量",
+    "ja": "Pexels での閲覧数"
+  },
+  "stat.visits": {
+    "en": "personal-site visits",
+    "zh": "个人网站访问量",
+    "ja": "個人サイトの訪問数"
+  },
+  "stat.photos": {
+    "en": "photos on Pexels",
+    "zh": "Pexels 上的作品",
+    "ja": "Pexelsの作品数"
+  },
+  "stat.langs": {
+    "en": "working languages",
+    "zh": "工作语言",
+    "ja": "使える言語"
+  },
+  "deck.next": {
+    "en": "Next photo",
+    "zh": "下一张",
+    "ja": "次の写真"
+  },
+  "deck.prev": {
+    "en": "Previous photo",
+    "zh": "上一张",
+    "ja": "前の写真"
+  },
+  "work.site": {
+    "en": "Personal website — 2,000,000+ visits, self-hosted WordPress on a LAMP stack.",
+    "zh": "个人网站——累计访问超过 2,000,000 次，在 LAMP 环境上自建的 WordPress。",
+    "ja": "個人サイト。累計2,000,000回以上の訪問があり、LAMP環境のWordPressで自前運用している。"
+  },
+  "work.scraper": {
+    "en": "News scraper",
+    "zh": "新闻爬虫",
+    "ja": "ニューススクレイパー"
+  },
+  "photos.title": {
+    "en": "Through the lens",
+    "zh": "镜头之下",
+    "ja": "レンズ越しに"
+  },
+  "photos.lede": {
+    "en": "Mount Fuji at dusk, Gion Matsuri floats, airliners and old libraries — shot on Nikon and Bronica since 2010.",
+    "zh": "黄昏的富士山、祇园祭的山鉾、客机与老图书馆——2010 年起用尼康和勃朗尼卡拍摄。",
+    "ja": "夕暮れの富士山、祇園祭の山鉾、旅客機、古い図書館。2010年からニコンとブロニカで撮っている。"
+  },
+  "photos.highlights": {
+    "en": "Highlights",
+    "zh": "代表作",
+    "ja": "代表作"
+  },
+  "photos.hlNote": {
+    "en": "{n} picks from {total} featured photos",
+    "zh": "从 {total} 张 Pexels 推荐作品中挑选 {n} 张",
+    "ja": "Pexelsの注目作品{total}枚から{n}枚"
+  },
+  "photos.latest": {
+    "en": "Latest featured",
+    "zh": "最新推荐作品",
+    "ja": "最新の注目作品"
+  },
+  "photos.latestNote": {
+    "en": "{n} most recent",
+    "zh": "最近 {n} 张",
+    "ja": "最新 {n} 枚"
+  },
+  "px.synced": {
+    "en": "Synced from Pexels · {when}",
+    "zh": "同步自 Pexels · {when}",
+    "ja": "Pexelsから同期 · {when}"
+  },
+  "px.uploads": {
+    "en": "uploads",
+    "zh": "上传",
+    "ja": "投稿"
+  },
+  "px.featured": {
+    "en": "featured",
+    "zh": "获推荐",
+    "ja": "注目作品"
+  },
+  "px.rank": {
+    "en": "all-time rank",
+    "zh": "历史排名",
+    "ja": "通算順位"
+  },
+  "px.followers": {
+    "en": "followers",
+    "zh": "关注者",
+    "ja": "フォロワー"
+  },
+  "f.festivals": {
+    "en": "Festivals",
+    "zh": "祭典",
+    "ja": "祭り"
+  },
+  "photos.profile": {
+    "en": "Full portfolio on Pexels",
+    "zh": "在 Pexels 查看全部作品",
+    "ja": "Pexelsで全作品を見る"
+  },
+  "photos.more": {
+    "en": "Show more",
+    "zh": "显示更多",
+    "ja": "もっと見る"
+  },
+  "f.all": {
+    "en": "All",
+    "zh": "全部",
+    "ja": "すべて"
+  },
+  "f.aviation": {
+    "en": "Aviation",
+    "zh": "航空",
+    "ja": "航空"
+  },
+  "f.cities": {
+    "en": "Cities",
+    "zh": "城市",
+    "ja": "街"
+  },
+  "f.architecture": {
+    "en": "Architecture",
+    "zh": "建筑",
+    "ja": "建築"
+  },
+  "f.nature": {
+    "en": "Nature",
+    "zh": "自然",
+    "ja": "自然"
+  },
+  "lb.close": {
+    "en": "Close",
+    "zh": "关闭",
+    "ja": "閉じる"
+  },
+  "lb.open": {
+    "en": "Open on Pexels",
+    "zh": "在 Pexels 打开",
+    "ja": "Pexelsで開く"
+  },
+  "board.title": {
+    "en": "Departures",
+    "zh": "出发",
+    "ja": "出発"
+  },
+  "board.when": {
+    "en": "When",
+    "zh": "时间",
+    "ja": "時期"
+  },
+  "board.flight": {
+    "en": "Flight",
+    "zh": "航班",
+    "ja": "便名"
+  },
+  "board.to": {
+    "en": "To",
+    "zh": "前往",
+    "ja": "行き先"
+  },
+  "board.what": {
+    "en": "Details",
+    "zh": "详情",
+    "ja": "内容"
+  },
+  "board.status": {
+    "en": "Status",
+    "zh": "状态",
+    "ja": "状況"
+  },
+  "journey.toolkit": {
+    "en": "Toolkit",
+    "zh": "工具箱",
+    "ja": "ツールキット"
+  },
+  "journey.recognition": {
+    "en": "Recognition",
+    "zh": "荣誉",
+    "ja": "受賞歴"
+  },
+  "st.boarding": {
+    "en": "Boarding",
+    "zh": "登机中",
+    "ja": "搭乗中"
+  },
+  "st.inflight": {
+    "en": "In flight",
+    "zh": "飞行中",
+    "ja": "飛行中"
+  },
+  "st.landed": {
+    "en": "Landed",
+    "zh": "已到达",
+    "ja": "到着"
+  },
+  "off.title": {
+    "en": "Off the clock",
+    "zh": "工作之外",
+    "ja": "仕事の外で"
+  },
+  "radio.play": {
+    "en": "Play in Morse",
+    "zh": "播放摩尔斯电码",
+    "ja": "モールスで再生"
+  },
+  "radio.stop": {
+    "en": "Stop",
+    "zh": "停止",
+    "ja": "停止"
+  },
+  "taiko.drum": {
+    "en": "Taiko drum",
+    "zh": "太鼓",
+    "ja": "太鼓"
+  },
+  "taiko.combo": {
+    "en": "combo",
+    "zh": "连击",
+    "ja": "コンボ"
+  },
+  "also": {
+    "en": "Also",
+    "zh": "还有",
+    "ja": "ほかにも"
+  },
+  "copy": {
+    "en": "Copy",
+    "zh": "复制",
+    "ja": "コピー"
+  },
+  "copied": {
+    "en": "Copied",
+    "zh": "已复制",
+    "ja": "コピーした"
+  },
+  "contact.title": {
+    "en": "Say hi.",
+    "zh": "打个招呼吧。",
+    "ja": "気軽にどうぞ。"
+  },
+  "contact.lede": {
+    "en": "Photos, radio, flight sims or SSCIM — my inbox is open.",
+    "zh": "照片、无线电、模拟飞行或 SSCIM，都欢迎来信聊聊。",
+    "ja": "写真、無線、フライトシム、SSCIM。どんな話題でも連絡してほしい。"
+  },
+  "footer.built": {
+    "en": "Built with React, Vite & Tailwind CSS",
+    "zh": "使用 React、Vite 与 Tailwind CSS 构建",
+    "ja": "React・Vite・Tailwind CSSで構築"
+  },
+  "top": {
+    "en": "Back to top ↑",
+    "zh": "回到顶部 ↑",
+    "ja": "トップへ ↑"
+  }
+}

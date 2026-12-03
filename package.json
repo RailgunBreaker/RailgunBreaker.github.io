@@ -13,6 +13,7 @@
     "lint": "eslint .",
     "lint:check": "eslint . --max-warnings=0",
     "generate:rolling-images": "FORCE_ROLLING_IMAGES=true scripts/prepare-image-links.sh",
+    "sync:pexels": "scripts/sync-pexels.sh",
     "validate-i18n": "tsx scripts/validate-i18n.ts",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
