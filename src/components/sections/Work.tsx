@@ -1,3 +1,4 @@
+import sscimLogo from "@/assets/images/sscim-logo.webp";
 import { useContent } from "@/hooks/useContent";
 import { SSCIM_SOURCE_URL, SSCIM_TSMC_URL } from "@/lib/sscim";
 import { SupplierNetwork } from "../network/SupplierNetwork";
@@ -35,8 +36,15 @@ export function Work() {
           <div className="grid grid-cols-1 gap-x-12 gap-y-1.5 min-[980px]:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] min-[980px]:items-end">
             <div>
               <p className={eyebrowSm}>{t("projects.sscim.eyebrow")}</p>
-              <h3 className="mt-3.5 text-[clamp(1.6rem,3vw,2.3rem)] leading-[1.1] font-bold tracking-[-0.025em] text-white">
-                {t("projects.sscim.title")}
+              <h3 className="mt-4">
+                <img
+                  src={sscimLogo}
+                  alt={t("projects.sscim.title")}
+                  width={880}
+                  height={244}
+                  draggable={false}
+                  className="h-auto w-[min(100%,440px)]"
+                />
               </h3>
               <p className="mt-3.5 text-[1.05rem] text-[#cfe0f3]">
                 {t("projects.sscim.description")}
