@@ -769,6 +769,16 @@
     "zh": "使用 React、Vite 与 Tailwind CSS 构建",
     "ja": "React・Vite・Tailwind CSSで構築"
   },
+  "footer.oshi": {
+    "en": "Genshin main: Furina",
+    "zh": "原神本命：芙宁娜",
+    "ja": "原神の推し：フリーナ"
+  },
+  "footer.oshiCopy": {
+    "en": "Copy my Genshin UID",
+    "zh": "复制我的原神 UID",
+    "ja": "原神のUIDをコピー"
+  },
   "top": {
     "en": "Back to top ↑",
     "zh": "回到顶部 ↑",
