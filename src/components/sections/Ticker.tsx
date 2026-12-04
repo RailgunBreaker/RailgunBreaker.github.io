@@ -14,7 +14,7 @@ const ITEMS = [
   "Nikon Z7II",
   "Bronica ECTL 6×6",
   "Microsoft Flight Simulator",
-  "Boeing 787-9 · FL350",
+  "Boeing 787-10 · FL350",
   "宋国华 · 宋 国華",
   `${views} Pexels views`,
   "Gion Matsuri · 祇園祭",
