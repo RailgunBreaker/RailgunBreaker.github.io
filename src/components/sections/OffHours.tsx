@@ -52,7 +52,7 @@ function Profiles() {
     <article
       data-reveal
       data-spot
-      className={`${tile} min-[1001px]:col-[4/span_3]`}
+      className={`${tile} min-[1001px]:col-[1/span_3]`}
     >
       <p className={eyebrowSm}>{t("hobbies.profile.title")}</p>
       <ul className="flex flex-col gap-1.5">
@@ -120,9 +120,13 @@ export function OffHours() {
           <FlightTile />
           <TaikoTile />
           <Profiles />
-          <article data-reveal data-spot className={tile}>
+          <article
+            data-reveal
+            data-spot
+            className={`${tile} min-[1001px]:col-[4/span_3]`}
+          >
             <p className={eyebrowSm}>{t("also")}</p>
-            <div className="grid gap-x-7 gap-y-[18px] min-[760px]:grid-cols-3">
+            <div className="grid gap-x-7 gap-y-[18px] min-[760px]:max-[1000px]:grid-cols-3">
               {ALSO.map(([title, keys]) => (
                 <div key={title}>
                   <h4 className="mb-2.5 text-base font-bold text-white">

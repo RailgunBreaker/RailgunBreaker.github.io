@@ -165,9 +165,29 @@
     "ja": "{firms} 社 · 取引記録 {links} 件 · SSCIMサプライヤー階層データ（{date}）"
   },
   "flight.cap": {
-    "en": "Microsoft Flight Simulator · ANA Boeing 787-9",
-    "zh": "微软模拟飞行 · 全日空波音 787-9",
-    "ja": "Microsoft Flight Simulator · ANA ボーイング787-9"
+    "en": "Microsoft Flight Simulator · ANA Boeing 787-10",
+    "zh": "微软模拟飞行 · 全日空波音 787-10",
+    "ja": "Microsoft Flight Simulator · ANA ボーイング787-10"
+  },
+  "flight.play": {
+    "en": "Take off",
+    "zh": "起飞",
+    "ja": "離陸する"
+  },
+  "flight.hint": {
+    "en": "Space or tap to climb",
+    "zh": "按空格或点击即可爬升",
+    "ja": "スペースかタップで上昇"
+  },
+  "flight.climb": {
+    "en": "Climb",
+    "zh": "爬升",
+    "ja": "上昇"
+  },
+  "flight.retry": {
+    "en": "Go around",
+    "zh": "复飞",
+    "ja": "ゴーアラウンド"
   },
   "nav.work": {
     "en": "Work",
@@ -438,6 +458,101 @@
     "en": "combo",
     "zh": "连击",
     "ja": "コンボ"
+  },
+  "game.play": {
+    "en": "Play",
+    "zh": "开始",
+    "ja": "プレイ"
+  },
+  "game.stop": {
+    "en": "Stop",
+    "zh": "停止",
+    "ja": "やめる"
+  },
+  "game.resume": {
+    "en": "Resume",
+    "zh": "继续",
+    "ja": "再開"
+  },
+  "game.retry": {
+    "en": "Retry",
+    "zh": "再来一次",
+    "ja": "もう一度"
+  },
+  "game.score": {
+    "en": "Score",
+    "zh": "得分",
+    "ja": "スコア"
+  },
+  "game.best": {
+    "en": "Best",
+    "zh": "最高",
+    "ja": "ベスト"
+  },
+  "game.newBest": {
+    "en": "New best",
+    "zh": "新纪录",
+    "ja": "自己ベスト"
+  },
+  "taiko.song": {
+    "en": "Yozakura Ranbu",
+    "zh": "夜樱乱舞",
+    "ja": "夜桜乱舞"
+  },
+  "taiko.level": {
+    "en": "Difficulty",
+    "zh": "难度",
+    "ja": "難易度"
+  },
+  "taiko.normal": {
+    "en": "Normal",
+    "zh": "普通",
+    "ja": "ノーマル"
+  },
+  "taiko.expert": {
+    "en": "Expert",
+    "zh": "专家",
+    "ja": "エキスパート"
+  },
+  "taiko.great": {
+    "en": "GREAT",
+    "zh": "完美",
+    "ja": "グレート"
+  },
+  "taiko.good": {
+    "en": "GOOD",
+    "zh": "良好",
+    "ja": "グッド"
+  },
+  "taiko.miss": {
+    "en": "MISS",
+    "zh": "失误",
+    "ja": "ミス"
+  },
+  "taiko.fullCombo": {
+    "en": "Full combo!",
+    "zh": "全连！",
+    "ja": "フルコンボ！"
+  },
+  "taiko.clear": {
+    "en": "Cleared",
+    "zh": "通关",
+    "ja": "クリア"
+  },
+  "taiko.keepGoing": {
+    "en": "Keep practising",
+    "zh": "继续加油",
+    "ja": "もう一息"
+  },
+  "taiko.accuracy": {
+    "en": "Accuracy",
+    "zh": "准确率",
+    "ja": "精度"
+  },
+  "taiko.maxCombo": {
+    "en": "Max combo",
+    "zh": "最大连击",
+    "ja": "最大コンボ"
   },
   "also": {
     "en": "Also",
