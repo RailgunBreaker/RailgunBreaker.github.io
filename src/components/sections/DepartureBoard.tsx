@@ -2,15 +2,24 @@ import { useEffect, useRef, useState } from "react";
 import { useContent } from "@/hooks/useContent";
 import { useReducedMotion } from "@/hooks/useMediaQuery";
 import { reveal } from "../ui/classes";
+import ana from "@/assets/images/logos/ana.svg";
+import anu from "@/assets/images/logos/anu.svg";
+import ritsumeikan from "@/assets/images/logos/ritsumeikan.svg";
+import umich from "@/assets/images/logos/umich.svg";
+import waseda from "@/assets/images/logos/waseda.svg";
 
 type Status = "boarding" | "inflight" | "landed";
 
-/* Each stop is a "flight": IATA code of the nearest airport, flight number by year, CV status. */
+/*
+ * Each stop is a "flight": IATA code of the nearest airport, flight number by year, CV status,
+ * and the institution's logo where a real board shows the airline's.
+ */
 const BOARD: {
   code: string;
   flight: string;
   status: Status;
   key: string;
+  logo: string;
   bullets: number;
 }[] = [
   {
@@ -18,6 +27,7 @@ const BOARD: {
     flight: "RB26",
     status: "inflight",
     key: "education.waseda",
+    logo: waseda,
     bullets: 2,
   },
   {
@@ -25,6 +35,7 @@ const BOARD: {
     flight: "RB25",
     status: "landed",
     key: "experience.research",
+    logo: ritsumeikan,
     bullets: 2,
   },
   {
@@ -32,6 +43,7 @@ const BOARD: {
     flight: "NH25",
     status: "landed",
     key: "experience.ana",
+    logo: ana,
     bullets: 2,
   },
   {
@@ -39,6 +51,7 @@ const BOARD: {
     flight: "RB23",
     status: "landed",
     key: "education.anu",
+    logo: anu,
     bullets: 3,
   },
   {
@@ -46,6 +59,7 @@ const BOARD: {
     flight: "RB22",
     status: "landed",
     key: "education.ritsumeikan",
+    logo: ritsumeikan,
     bullets: 5,
   },
   {
@@ -53,6 +67,7 @@ const BOARD: {
     flight: "RB24",
     status: "landed",
     key: "education.icpsr",
+    logo: umich,
     bullets: 1,
   },
 ];
@@ -67,9 +82,9 @@ const STATUS_CLASS: Record<Status, string> = {
   landed: "bg-[rgb(148_197_255/0.06)] text-dim",
 };
 
-/* 158px when · 62px flight · 118px code · details · 150px status */
+/* 158px when · 106px logo and flight · 118px code · details · 150px status */
 const COLUMNS =
-  "grid grid-cols-[158px_62px_118px_1fr_150px] items-center gap-4 px-5";
+  "grid grid-cols-[158px_106px_118px_1fr_150px] items-center gap-4 px-5";
 
 /** Spins a row of characters through random letters before landing on their own. */
 function rollFlaps(spans: HTMLElement[]) {
@@ -205,7 +220,13 @@ export function DepartureBoard() {
                 <span className="font-mono text-[0.8rem] text-[#c7d6e8] max-[860px]:[grid-area:when]">
                   {t(`${row.key}.date`)}
                 </span>
-                <span className="font-code text-gold text-[0.85rem] font-bold max-[860px]:justify-self-end max-[860px]:[grid-area:flight]">
+                <span className="font-code text-gold flex items-center gap-2.5 text-[0.85rem] font-bold max-[860px]:justify-self-end max-[860px]:[grid-area:flight]">
+                  <img
+                    src={row.logo}
+                    alt=""
+                    draggable={false}
+                    className="h-8 w-12 flex-none object-contain"
+                  />
                   <FlapText text={row.flight} className="inline-block" />
                 </span>
                 <span className="max-[860px]:[grid-area:flap]">
@@ -249,7 +270,7 @@ export function DepartureBoard() {
                 }`}
               >
                 <div className="overflow-hidden">
-                  <ul className="pt-0.5 pr-5 pb-[22px] pl-[calc(20px+158px+62px+118px+48px+18px)] text-[0.93rem] text-[#b9cbe2] max-[860px]:pt-0 max-[860px]:pr-4 max-[860px]:pb-[18px] max-[860px]:pl-[34px] [&>li+li]:mt-1.5">
+                  <ul className="pt-0.5 pr-5 pb-[22px] pl-[calc(20px+158px+106px+118px+48px+18px)] text-[0.93rem] text-[#b9cbe2] max-[860px]:pt-0 max-[860px]:pr-4 max-[860px]:pb-[18px] max-[860px]:pl-[34px] [&>li+li]:mt-1.5">
                     {Array.from({ length: row.bullets }, (_, b) => (
                       <li key={b} className="list-disc">
                         {t(`${row.key}.bullet${b + 1}`)}

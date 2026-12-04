@@ -1,5 +1,6 @@
 import { copyText } from "@/hooks/stores/useToast";
 import { useContent } from "@/hooks/useContent";
+import { GENSHIN_UID } from "@/lib/profiles";
 import {
   card,
   cardFill,
@@ -13,8 +14,6 @@ import { SectionHead } from "../ui/SectionHead";
 import { FlightTile } from "./FlightTile";
 import { RadioTile } from "./RadioTile";
 import { TaikoTile } from "./TaikoTile";
-
-const GENSHIN_UID = "174463696";
 
 const PROFILES: { icon: string; key: string; href?: string }[] = [
   { icon: "GH", key: "github", href: "https://github.com/RailgunBreaker" },
