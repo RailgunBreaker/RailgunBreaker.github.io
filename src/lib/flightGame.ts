@@ -3,9 +3,11 @@
  * skyscrapers and storm clouds. Draws to a canvas in world units (WORLD_H tall) and
  * reports altitude, ground speed and pitch every frame.
  */
+import { drawAirliner, PIVOT } from "./airliner";
 import { audioContext, blip, noiseHit } from "./audio";
 import {
   cloudSprite,
+  drawBlinker,
   farLayer,
   midLayer,
   nearLayer,
@@ -62,32 +64,6 @@ const FLAP = -168;
 const MAX_FALL = 270;
 const IDLE_SPEED = 58;
 const PLANE_SCALE = 0.22;
-const PIVOT = 133;
-
-/*
- * An ANA 787-10 (B78X) in its own units, nose at x≈260: the old tile's 787-9 outline
- * with the -10's fuselage plugs, +9 behind the wing and +11 ahead of it.
- */
-const BODY =
-  "M6 -3 C14 -7 30 -9 46 -9 L226 -9 C242 -9 254 -5 260 0 C256 5 246 8.6 232 9 L60 9 C40 9 22 6 6 -3 Z";
-const PATHS = {
-  body: BODY,
-  fin: "M46 -8.5 L24 -50 L11 -50 L5 -4 Z",
-  finTip: "M24 -50 L11 -50 L9.4 -38 L28 -42 Z",
-  stab: "M48 -1 L18 -4.5 L12 -3.5 L40 1.5 Z",
-  wing: "M173 5 L129 7 L89 25 C93 27.4 101 27.2 106 25.2 Z",
-  pylon: "M149 8 L164 8 L161.5 12.6 L145 12.6 Z",
-  engine:
-    "M167 11 C173.4 11 174 23 167 23 L137 21.6 L132 19.6 L132 14.4 L137 12.4 Z",
-  cockpit: "M241 -5.8 L249.5 -5.6 L253 -3 L242 -3.2 Z",
-  beam: "M159 6 L580 -30 L580 90 Z",
-};
-type Shapes = Record<keyof typeof PATHS, Path2D>;
-let shapes: Shapes | null = null;
-const plane = () =>
-  (shapes ??= Object.fromEntries(
-    Object.entries(PATHS).map(([k, d]) => [k, new Path2D(d)]),
-  ) as Shapes);
 
 /* Fuselage hit circles relative to the pivot, before scaling: forgiving on the fin and wing. */
 const HITBOX = [
@@ -422,19 +398,9 @@ export function createFlightGame(canvas: HTMLCanvasElement, cb: Callbacks) {
 
   const blinkers = (list: Blinker[], offset: number, tile: number) => {
     for (const b of list) {
-      const on = (clock / b.period + b.phase) % 1 < 0.45;
-      if (!on) continue;
       let x = b.x - offset;
       if (x < -3) x += tile;
-      if (x > width + 3) continue;
-      ctx.fillStyle = "rgba(255, 80, 80, 0.25)";
-      ctx.beginPath();
-      ctx.arc(x, b.y, 1.8, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.fillStyle = "#ff5a5a";
-      ctx.beginPath();
-      ctx.arc(x, b.y, 0.65, 0, Math.PI * 2);
-      ctx.fill();
+      if (x <= width + 3) drawBlinker(ctx, b, x, clock);
     }
   };
 
@@ -543,90 +509,15 @@ export function createFlightGame(canvas: HTMLCanvasElement, cb: Callbacks) {
   };
 
   const drawPlane = () => {
-    const p = plane();
     ctx.save();
     ctx.translate(planeX(), y);
     ctx.rotate(angle);
     ctx.scale(PLANE_SCALE, PLANE_SCALE);
     ctx.translate(-PIVOT, 0);
-
-    /* landing lights cutting through the night */
-    if (phase !== "crashed" && phase !== "over") {
-      const beam = ctx.createLinearGradient(159, 6, 580, 30);
-      beam.addColorStop(0, "rgba(255, 246, 214, 0.32)");
-      beam.addColorStop(1, "rgba(255, 246, 214, 0)");
-      ctx.fillStyle = beam;
-      ctx.fill(p.beam);
-    }
-
-    ctx.fillStyle = "#12347a";
-    ctx.fill(p.fin);
-    ctx.fillStyle = "#1fa3e8";
-    ctx.fill(p.finTip);
-    ctx.fillStyle = "#e3e9f1";
-    ctx.fill(p.stab);
-
-    const body = ctx.createLinearGradient(0, -9, 0, 9);
-    body.addColorStop(0, "#ffffff");
-    body.addColorStop(0.6, "#e9eef5");
-    body.addColorStop(1, "#b9c6d8");
-    ctx.fillStyle = body;
-    ctx.fill(p.body);
-    ctx.save();
-    ctx.clip(p.body);
-    ctx.lineWidth = 2;
-    ctx.strokeStyle = "#12347a";
-    ctx.beginPath();
-    ctx.moveTo(0, 1);
-    ctx.bezierCurveTo(60, 2.6, 159, 3.8, 260, 4);
-    ctx.stroke();
-    ctx.strokeStyle = "#1fa3e8";
-    ctx.beginPath();
-    ctx.moveTo(0, 3.6);
-    ctx.bezierCurveTo(60, 5.2, 159, 6.4, 260, 6.6);
-    ctx.stroke();
-    ctx.restore();
-
-    ctx.strokeStyle = "rgba(36, 58, 87, 0.85)";
-    ctx.lineWidth = 2.6;
-    ctx.setLineDash([2, 2.6]);
-    ctx.beginPath();
-    ctx.moveTo(56, -2.7);
-    ctx.lineTo(226, -2.7);
-    ctx.stroke();
-    ctx.setLineDash([]);
-    ctx.fillStyle = "#14243b";
-    ctx.fill(p.cockpit);
-
-    ctx.fillStyle = "#dfe6ef";
-    ctx.fill(p.wing);
-    ctx.fillStyle = "#cdd6e2";
-    ctx.fill(p.pylon);
-    ctx.fillStyle = "#f2f5f9";
-    ctx.fill(p.engine);
-    ctx.strokeStyle = "#12347a";
-    ctx.lineWidth = 1.8;
-    ctx.beginPath();
-    ctx.ellipse(168.6, 17, 2.4, 5.9, 0, 0, Math.PI * 2);
-    ctx.stroke();
-
-    const t = clock % 1.3;
-    if (t < 0.65) {
-      ctx.fillStyle = "#f87171";
-      ctx.beginPath();
-      ctx.arc(141, -9.4, 2.4, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    if (clock % 1.9 < 0.1) {
-      ctx.fillStyle = "#ffffff";
-      ctx.beginPath();
-      ctx.arc(5.5, -3, 3.6, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    ctx.fillStyle = "#4ade80";
-    ctx.beginPath();
-    ctx.arc(98, 26.6, 2.2, 0, Math.PI * 2);
-    ctx.fill();
+    drawAirliner(ctx, {
+      clock,
+      lights: phase !== "crashed" && phase !== "over",
+    });
     ctx.restore();
   };
 
@@ -721,6 +612,7 @@ export function createFlightGame(canvas: HTMLCanvasElement, cb: Callbacks) {
   };
 
   return {
+    kind: "arcade" as const,
     start,
     press,
     pause,

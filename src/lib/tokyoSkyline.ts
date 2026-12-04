@@ -6,9 +6,22 @@
 
 export const WORLD_H = 200;
 
-type Ctx = CanvasRenderingContext2D;
+export type Ctx = CanvasRenderingContext2D;
 
 export type Blinker = { x: number; y: number; phase: number; period: number };
+
+/** Draws an aviation obstruction light if it is lit at `clock` seconds. */
+export function drawBlinker(ctx: Ctx, b: Blinker, x: number, clock: number) {
+  if ((clock / b.period + b.phase) % 1 >= 0.45) return;
+  ctx.fillStyle = "rgba(255, 80, 80, 0.25)";
+  ctx.beginPath();
+  ctx.arc(x, b.y, 1.8, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = "#ff5a5a";
+  ctx.beginPath();
+  ctx.arc(x, b.y, 0.65, 0, Math.PI * 2);
+  ctx.fill();
+}
 
 export type Layer = {
   canvas: HTMLCanvasElement;
@@ -19,7 +32,7 @@ export type Layer = {
   blinkers: Blinker[];
 };
 
-type Style = {
+export type Style = {
   base: number;
   h: [number, number];
   w: [number, number];
@@ -33,8 +46,8 @@ type Style = {
 /** Height caps along a layer: 0 leaves the stretch empty. */
 type Cap = { from: number; to: number; max: number };
 
-const WINDOWS = ["#ffd98a", "#ffe9b8", "#e8f1ff", "#9fd4ff", "#ffc46b"];
-const NEON = ["#ff5fa2", "#5ff0ff", "#ffd166", "#b28dff"];
+export const WINDOWS = ["#ffd98a", "#ffe9b8", "#e8f1ff", "#9fd4ff", "#ffc46b"];
+export const NEON = ["#ff5fa2", "#5ff0ff", "#ffd166", "#b28dff"];
 
 /** Deterministic PRNG (mulberry32) so the skyline survives a resize unchanged. */
 export function seeded(seed: number) {
@@ -49,7 +62,7 @@ export function seeded(seed: number) {
 
 const lerp = ([a, b]: [number, number], t: number) => a + (b - a) * t;
 
-function surface(width: number, height: number, k: number) {
+export function surface(width: number, height: number, k: number) {
   const canvas = document.createElement("canvas");
   canvas.width = Math.max(1, Math.ceil(width * k));
   canvas.height = Math.max(1, Math.ceil(height * k));
@@ -59,17 +72,17 @@ function surface(width: number, height: number, k: number) {
 }
 
 /** Sets a glow whose radius is in world units, whatever the canvas scale. */
-function glow(ctx: Ctx, color: string, units: number) {
+export function glow(ctx: Ctx, color: string, units: number) {
   ctx.shadowColor = color;
   ctx.shadowBlur = units * ctx.getTransform().a;
 }
 
-function noGlow(ctx: Ctx) {
+export function noGlow(ctx: Ctx) {
   ctx.shadowColor = "transparent";
   ctx.shadowBlur = 0;
 }
 
-function windowGrid(
+export function windowGrid(
   ctx: Ctx,
   rand: () => number,
   x: number,
@@ -95,7 +108,7 @@ function windowGrid(
   ctx.globalAlpha = 1;
 }
 
-function building(
+export function building(
   ctx: Ctx,
   rand: () => number,
   x: number,
@@ -167,7 +180,7 @@ function building(
 }
 
 /** Fills [0, width) with buildings; a building that crosses the end is drawn again at the start so the tile wraps. */
-function street(
+export function street(
   ctx: Ctx,
   rand: () => number,
   width: number,
@@ -200,7 +213,7 @@ function street(
 
 /* ── landmarks ─────────────────────────────────────────────── */
 
-function skytree(
+export function skytree(
   ctx: Ctx,
   x: number,
   base: number,
@@ -267,7 +280,7 @@ function skytree(
   blinkers.push({ x, y: y(0.88), phase: 0.5, period: 1.6 });
 }
 
-function tokyoTower(
+export function tokyoTower(
   ctx: Ctx,
   x: number,
   base: number,
@@ -349,19 +362,14 @@ function tokyoTower(
   blinkers.push({ x, y: y(1) - 0.4, phase: 0.2, period: 1.4 });
 }
 
-function rainbowBridge(
+function bay(
   ctx: Ctx,
   from: number,
   to: number,
+  deck: number,
   base: number,
   rand: () => number,
 ) {
-  const deck = base - 10;
-  const t1 = from + (to - from) * 0.3;
-  const t2 = from + (to - from) * 0.7;
-  const top = deck - 38;
-
-  /* the bay */
   const water = ctx.createLinearGradient(0, deck, 0, base);
   water.addColorStop(0, "#071a36");
   water.addColorStop(1, "#04112a");
@@ -378,6 +386,23 @@ function rainbowBridge(
     );
   }
   ctx.globalAlpha = 1;
+}
+
+export function rainbowBridge(
+  ctx: Ctx,
+  from: number,
+  to: number,
+  base: number,
+  rand: () => number,
+  ownWater = true,
+) {
+  const deck = base - 10;
+  const t1 = from + (to - from) * 0.3;
+  const t2 = from + (to - from) * 0.7;
+  const top = deck - 38;
+
+  /* the bay, unless the caller paints its own */
+  if (ownWater) bay(ctx, from, to, deck, base, rand);
 
   const quad = (
     x0: number,
@@ -453,7 +478,7 @@ function rainbowBridge(
   }
 }
 
-function cocoonTower(ctx: Ctx, x: number, base: number, h: number) {
+export function cocoonTower(ctx: Ctx, x: number, base: number, h: number) {
   const y = (f: number) => base - h * f;
   const p = new Path2D();
   p.moveTo(x - 4.2, base);
@@ -478,7 +503,7 @@ function cocoonTower(ctx: Ctx, x: number, base: number, h: number) {
   ctx.restore();
 }
 
-function docomoTower(
+export function docomoTower(
   ctx: Ctx,
   rand: () => number,
   x: number,
@@ -504,7 +529,7 @@ function docomoTower(
   noGlow(ctx);
 }
 
-function metroGov(
+export function metroGov(
   ctx: Ctx,
   rand: () => number,
   x: number,

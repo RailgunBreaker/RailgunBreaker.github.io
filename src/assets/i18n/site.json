@@ -189,6 +189,191 @@
     "zh": "复飞",
     "ja": "ゴーアラウンド"
   },
+  "flight.mode": {
+    "en": "Mode",
+    "zh": "模式",
+    "ja": "モード"
+  },
+  "flight.mode.arcade": {
+    "en": "Arcade",
+    "zh": "街机",
+    "ja": "アーケード"
+  },
+  "flight.mode.explore": {
+    "en": "Explore",
+    "zh": "自由探索",
+    "ja": "自由探索"
+  },
+  "flight.exploreHint": {
+    "en": "Arrows or drag to fly · destination Haneda",
+    "zh": "方向键或拖动操纵 · 目的地羽田",
+    "ja": "矢印キーかドラッグで操縦 · 目的地は羽田"
+  },
+  "flight.steer": {
+    "en": "Fly the airliner",
+    "zh": "操纵飞机",
+    "ja": "機体を操縦"
+  },
+  "flight.restart": {
+    "en": "Restart",
+    "zh": "从头开始",
+    "ja": "最初から"
+  },
+  "flight.again": {
+    "en": "Fly again",
+    "zh": "再飞一次",
+    "ja": "もう一度飛ぶ"
+  },
+  "flight.landed": {
+    "en": "Landed at Haneda",
+    "zh": "已降落羽田",
+    "ja": "羽田に着陸"
+  },
+  "flight.time": {
+    "en": "Time",
+    "zh": "用时",
+    "ja": "所要時間"
+  },
+  "flight.crash.terrain": {
+    "en": "Flew into the ground",
+    "zh": "撞上地面",
+    "ja": "地面に激突"
+  },
+  "flight.crash.water": {
+    "en": "Ditched in the water",
+    "zh": "坠入水中",
+    "ja": "水面に不時着"
+  },
+  "flight.crash.hard": {
+    "en": "Hard landing",
+    "zh": "重着陆",
+    "ja": "ハードランディング"
+  },
+  "flight.crash.gear": {
+    "en": "Gear-up landing",
+    "zh": "未放起落架着陆",
+    "ja": "胴体着陸"
+  },
+  "flight.grade.butter": {
+    "en": "Butter",
+    "zh": "丝滑",
+    "ja": "バター"
+  },
+  "flight.grade.smooth": {
+    "en": "Smooth",
+    "zh": "平稳",
+    "ja": "スムーズ"
+  },
+  "flight.grade.firm": {
+    "en": "Firm",
+    "zh": "略硬",
+    "ja": "やや硬め"
+  },
+  "flight.grade.hard": {
+    "en": "Hard",
+    "zh": "偏重",
+    "ja": "ハード"
+  },
+  "flight.spot.metroGov": {
+    "en": "Tokyo Metropolitan Government",
+    "zh": "东京都厅",
+    "ja": "東京都庁"
+  },
+  "flight.spot.cocoon": {
+    "en": "Mode Gakuen Cocoon Tower",
+    "zh": "蚕茧大厦",
+    "ja": "モード学園コクーンタワー"
+  },
+  "flight.spot.docomo": {
+    "en": "NTT Docomo Yoyogi Building",
+    "zh": "NTT都科摩代代木大楼",
+    "ja": "NTTドコモ代々木ビル"
+  },
+  "flight.spot.meiji": {
+    "en": "Meiji Jingu",
+    "zh": "明治神宫",
+    "ja": "明治神宮"
+  },
+  "flight.spot.shibuya": {
+    "en": "Shibuya Scramble Square",
+    "zh": "涩谷 Scramble Square",
+    "ja": "渋谷スクランブルスクエア"
+  },
+  "flight.spot.roppongi": {
+    "en": "Roppongi Hills Mori Tower",
+    "zh": "六本木新城森大厦",
+    "ja": "六本木ヒルズ森タワー"
+  },
+  "flight.spot.azabudai": {
+    "en": "Azabudai Hills Mori JP Tower",
+    "zh": "麻布台之丘森JP塔",
+    "ja": "麻布台ヒルズ森JPタワー"
+  },
+  "flight.spot.tokyoTower": {
+    "en": "Tokyo Tower",
+    "zh": "东京塔",
+    "ja": "東京タワー"
+  },
+  "flight.spot.palace": {
+    "en": "Imperial Palace",
+    "zh": "皇居",
+    "ja": "皇居"
+  },
+  "flight.spot.station": {
+    "en": "Tokyo Station",
+    "zh": "东京站",
+    "ja": "東京駅"
+  },
+  "flight.spot.ginza": {
+    "en": "Ginza Wako",
+    "zh": "银座和光",
+    "ja": "銀座和光"
+  },
+  "flight.spot.akihabara": {
+    "en": "Akihabara",
+    "zh": "秋叶原",
+    "ja": "秋葉原"
+  },
+  "flight.spot.sensoji": {
+    "en": "Sensō-ji",
+    "zh": "浅草寺",
+    "ja": "浅草寺"
+  },
+  "flight.spot.sumida": {
+    "en": "Sumida River",
+    "zh": "隅田川",
+    "ja": "隅田川"
+  },
+  "flight.spot.skytree": {
+    "en": "Tokyo Skytree",
+    "zh": "东京晴空塔",
+    "ja": "東京スカイツリー"
+  },
+  "flight.spot.rainbow": {
+    "en": "Rainbow Bridge",
+    "zh": "彩虹大桥",
+    "ja": "レインボーブリッジ"
+  },
+  "flight.spot.odaiba": {
+    "en": "Odaiba",
+    "zh": "台场",
+    "ja": "お台場"
+  },
+  "flight.spot.bigSight": {
+    "en": "Tokyo Big Sight",
+    "zh": "东京国际展示场",
+    "ja": "東京ビッグサイト"
+  },
+  "flight.spot.gateBridge": {
+    "en": "Tokyo Gate Bridge",
+    "zh": "东京门大桥",
+    "ja": "東京ゲートブリッジ"
+  },
+  "flight.spot.haneda": {
+    "en": "Haneda Airport · RJTT",
+    "zh": "羽田机场 · RJTT",
+    "ja": "羽田空港 · RJTT"
+  },
   "nav.work": {
     "en": "Work",
     "zh": "作品",
